@@ -1,4 +1,4 @@
-<img width="175" height="66" alt="image" src="https://github.com/user-attachments/assets/e1c36eef-f414-46d0-913c-871a3d449c39" /># tiiit10_3
+
 
 Программа на C++, которая ищет адреса электронной почты в тексте с помощью регулярного выражения (`std::regex`) и выводит их в консоль.
 
